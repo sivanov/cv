@@ -11,6 +11,14 @@
 
 #### Technical Experience 👩🏼‍💻
 
+**Software development, consulting and contractor/freelancer**<br>
+Aug 2022 – 2026 Present (4 years) | Remote<br>
+
+- 2023 - 2026 (4 years) - AI Engineer Python/NodeJS. Design AI-powered workflows and  most suitable LLMs that address real business challenges.
+- 2022 - 2026 - Consulting and Building Proof of Concepts (PoCs) and Minimum Viable Products (MVPs) for SaaS StartUps. Mainly used HTMX, SQLite 3 and AlpineJS for fast building. Dashboards, statistics  in real time or bactesting fro financial and stock market data.
+- Aug 2022 - 2024 (~2.5 years)- Smart contract consultatnt and contractor for Solidity, Ethereum, Polygon, BNB and Solana. TailwindCss, ReactJS, NextJS, Svelte and SvelteKit, Python, Flask, PostgreSQL, Sqlite3 and MongoDB. QA tests with Selenium, Playwright or Cypress. BTC and Lightning Network, De-Fi, Web3, IPFS.
+<hr>
+
 **Backend Developer at Lean Digital Solutions Ltd.** - [ls-s.com/en/products.html](https://ls-s.com/en/products.html) <br>
 Dec 2015 - Jully 2022 (6 yrs 8 months) | Sofia/Vratsa<br>
 
